@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <CWTL_ChooseSpotAndLand>Выбрать место приземления (нажмите ESC во время выбора, чтобы использовать стандартную посадку по умолчанию)</CWTL_ChooseSpotAndLand>
+  <CWTL_Disallowedlandingspot>Точка посадки недоступна. Выберите другое место для приземления.</CWTL_Disallowedlandingspot>
+  <CWTL_AttackSettlement>Атаковать {0}(Указать место высадки)</CWTL_AttackSettlement>
+  <CWTL_UseCustomLandingSpot>Включить эту функцию</CWTL_UseCustomLandingSpot>
+  <CWTL_Setting>Choose Where To Land</CWTL_Setting>
+  <CWTL_LaunchTo>Запустить к {LOCATION_label} (Выберите место приземления)</CWTL_LaunchTo>
+    
+
+  <CWTL_UnfogSpaceMap>Раскрыть местность на неисследованных космических картах (рекомендуется. Отключение может помешать выбору места посадки на полностью скрытых картах)</CWTL_UnfogSpaceMap>
+</LanguageData>

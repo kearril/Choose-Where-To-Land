@@ -14,7 +14,7 @@ namespace ChooseWhereToLand
         static ChooseWhereToLandMod()
         {
             var harmony = new Harmony("CWTL_ChooseWhereToLand");
-            harmony.PatchAll();
+            harmony.PatchAll(typeof(ChooseWhereToLandMod).Assembly);
         }
     }
     

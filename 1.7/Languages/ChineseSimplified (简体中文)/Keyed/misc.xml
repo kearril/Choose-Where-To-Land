@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+
+  <CWTL_ChooseSpotAndLand>选择落点然后降落(进入选点状态时按esc键使用原版默认降落)</CWTL_ChooseSpotAndLand>
+
+  <CWTL_Disallowedlandingspot>该降落点无效，请选择有效降落点</CWTL_Disallowedlandingspot>
+
+  <CWTL_AttackSettlement>进攻{0}(指定一个降落点)</CWTL_AttackSettlement>
+  
+  <CWTL_UseCustomLandingSpot>启用该功能</CWTL_UseCustomLandingSpot>
+
+  <CWTL_Setting>选择落点并降落</CWTL_Setting>
+
+  <CWTL_LaunchTo>发射到{LOCATION_label}(选择落点)</CWTL_LaunchTo>
+
+  <CWTL_UnfogSpaceMap>到达未探索的太空地图时揭示周边地形（建议开启。关闭后，抵达未探索地图时布满迷雾可能导致无法选择落点）</CWTL_UnfogSpaceMap>
+</LanguageData>
